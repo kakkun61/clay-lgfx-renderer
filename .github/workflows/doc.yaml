@@ -18,7 +18,7 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v7
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
       - run: nix build -L .#doc
       # The result is a read-only symbolic link into the Nix store; copy the
       # pages out so that the artifact holds plain files.
